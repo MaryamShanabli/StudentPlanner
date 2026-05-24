@@ -1,0 +1,35 @@
+# === STUDENT PLANNER .gitignore ===
+# The project already has a .gitignore — replace it with this
+
+# Firebase config — NEVER push, contains API keys
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+lib/firebase_options.dart
+
+# Flutter/Dart build artifacts
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+*.g.dart
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Android build
+android/.gradle/
+android/local.properties
+android/app/build/
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Test coverage
+coverage/
